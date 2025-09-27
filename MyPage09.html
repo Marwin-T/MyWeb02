@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- Table Tag is a Block Tag ทำตาราง เป็นแท็กคู่ -->
+
+    <!-- ตารางที่แต่ละแถวมีจำนวนคอลัมเท่ากัน (Row / Coolum) -->
+    <h1>ตารางแบบที่ 1</h1>
+    <table border="1px" width="600">
+        <tr>
+            <td>11</td>
+            <td>21</td>
+            <td>31</td>
+            <td>41</td>
+            <td>51</td>
+        </tr>
+        <tr>
+            <td>12</td>
+            <td>22</td>
+            <td>32</td>
+            <td>42</td>
+            <td>52</td>
+        </tr>
+        <tr>
+            <td>13</td>
+            <td>23</td>
+            <td>33</td>
+            <td>43</td>
+            <td>53</td>
+        </tr>
+        <tr>
+            <td>14</td>
+            <td>24</td>
+            <td>34</td>
+            <td>44</td>
+            <td>54</td>
+        </tr>
+
+    </table>
+    <br>
+    <br>
+    <!-- ตารางที่แต่ละแถวมีจำนวนคอลัมไม่เท่ากัน (Row / Coolum) -->
+    <h1>ตารางแบบที่ 2 แต่ละช่องขนาดไม่เท่ากัน</h1>
+    <table style="text-align: center;" border="1px" width="500">
+        <tr style="background-color: rgb(229, 255, 0);">
+            <td colspan="2" rowspan="2">a</td>
+            <td>b</td>
+            <td>c</td>
+            <td>d</td>
+        </tr>
+        <tr style="background-color: green;">
+            <td colspan="2">e</td>
+            <td rowspan="2">f</td>
+        </tr>
+        <tr style="background-color: blue;">
+            <td>g</td>
+            <td>h</td>
+            <td>i</td>
+            <td rowspan="3">j</td>
+        </tr>
+        <tr style="background-color: pink;">
+            <td colspan="3">k</td>
+            <td>l</td>
+        </tr>
+        <tr style="background-color: orange;">
+            <td colspan="2" style="background-color: red;">m</td>
+            <td>n</td>
+            <td>o</td>
+        </tr>
+    </table>
+    <br>
+    <h1>WOrk Shop Table ครั้งที่ 1</h1>
+    <table style="text-align: center;" border="1px" width="500">
+        <tr style="background-color: yellow;">
+            <td colspan="2" rowspan="2">a</td>
+            <td>b</td>
+            <td>c</td>
+            <td rowspan="2">d</td>
+        </tr>
+        <tr style="background-color: blue;">
+            <td colspan="2">e</td>
+        </tr>
+        <tr style="background-color: green;">
+            <td rowspan="2">f</td>
+            <td colspan="3">g</td>
+            <td>h</td>
+        </tr>
+        <tr style="background-color: blueviolet;">
+            <td>i</td>
+            <td>j</td>
+            <td colspan="2">k</td>
+        </tr>
+
+</body>
+
+</html>
